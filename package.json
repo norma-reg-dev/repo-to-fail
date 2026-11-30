@@ -1,0 +1,13 @@
+{
+  "name": "repo-to-fail",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "INVALID_VERSION_$$$$",
+    "lodash": "not-a-version",
+    "this-package-does-not-exist-xyzxyz123": "^99.99.99",
+    "malicious-pkg": "1.0.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+  INTENTIONAL SYNTAX BREAK — missing comma and closing brace truncated here

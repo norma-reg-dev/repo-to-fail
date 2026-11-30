@@ -1,0 +1,6 @@
+THIS IS NOT VALID JSON AT ALL — intentionally malformed to break TS scanner
+{
+  "compilerOptions":
+    "strict": MISSING_COLON_AND_VALUE
+    "noImplicitAny": UNDEFINED
+  broken here
